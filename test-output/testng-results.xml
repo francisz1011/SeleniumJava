@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-01T11:15:33 IST" name="Suite" finished-at="2026-12-01T11:15:33 IST" duration-ms="58">
+    <groups>
+    </groups>
+    <test started-at="2026-12-01T11:15:33 IST" name="Test" finished-at="2026-12-01T11:15:33 IST" duration-ms="58">
+      <class name="SeleniumJava.SeleniumJava.firsttestcase">
+        <test-method signature="search()[pri:1, instance:SeleniumJava.SeleniumJava.firsttestcase@3d74bf60]" started-at="2026-12-01T11:15:33 IST" name="search" finished-at="2026-12-01T11:15:33 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- search -->
+        <test-method signature="logout()[pri:2, instance:SeleniumJava.SeleniumJava.firsttestcase@3d74bf60]" started-at="2026-12-01T11:15:33 IST" name="logout" finished-at="2026-12-01T11:15:33 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method signature="login()[pri:3, instance:SeleniumJava.SeleniumJava.firsttestcase@3d74bf60]" started-at="2026-12-01T11:15:33 IST" name="login" finished-at="2026-12-01T11:15:33 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+      </class> <!-- SeleniumJava.SeleniumJava.firsttestcase -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
